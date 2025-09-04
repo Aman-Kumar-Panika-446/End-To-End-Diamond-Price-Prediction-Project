@@ -1,0 +1,4 @@
+[ 2025-06-20 23:39:48,091 ] 97 werkzeug - WARNING -  * Debugger is active!
+[ 2025-06-20 23:39:48,097 ] 97 werkzeug - INFO -  * Debugger PIN: 109-887-752
+[ 2025-06-20 23:39:52,566 ] 97 werkzeug - INFO - 127.0.0.1 - - [20/Jun/2025 23:39:52] "POST /predict HTTP/1.1" 200 -
+[ 2025-06-20 23:39:52,587 ] 97 werkzeug - INFO - 127.0.0.1 - - [20/Jun/2025 23:39:52] "[36mGET /static/style.css HTTP/1.1[0m" 304 -

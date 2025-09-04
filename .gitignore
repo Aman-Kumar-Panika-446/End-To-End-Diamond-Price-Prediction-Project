@@ -1,0 +1,5 @@
+/myenv/
+/build/
+/Diamond_Price_Prediction.egg-info/
+*/__pycache__/
+*/.ipynb_checkpoints/

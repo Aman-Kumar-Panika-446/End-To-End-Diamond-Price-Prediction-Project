@@ -1,0 +1,9 @@
+[ 2025-09-01 17:12:17,545 ] 97 werkzeug - WARNING -  * Debugger is active!
+[ 2025-09-01 17:12:17,553 ] 97 werkzeug - INFO -  * Debugger PIN: 109-887-752
+[ 2025-09-01 17:12:36,336 ] 97 werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 17:12:36] "GET / HTTP/1.1" 200 -
+[ 2025-09-01 17:12:36,356 ] 97 werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 17:12:36] "GET /static/main.js HTTP/1.1" 200 -
+[ 2025-09-01 17:12:36,356 ] 97 werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 17:12:36] "GET /static/style.css HTTP/1.1" 200 -
+[ 2025-09-01 17:12:37,037 ] 97 werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 17:12:37] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+[ 2025-09-01 17:34:10,951 ] 97 werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 17:34:10] "GET /form HTTP/1.1" 200 -
+[ 2025-09-01 17:34:10,967 ] 97 werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 17:34:10] "[36mGET /static/main.js HTTP/1.1[0m" 304 -
+[ 2025-09-01 17:34:10,968 ] 97 werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 17:34:10] "[36mGET /static/style.css HTTP/1.1[0m" 304 -

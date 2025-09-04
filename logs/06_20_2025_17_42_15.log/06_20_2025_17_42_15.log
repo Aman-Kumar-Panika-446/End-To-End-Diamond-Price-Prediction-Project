@@ -1,0 +1,4 @@
+[ 2025-06-20 17:42:16,422 ] 22 root - INFO - Data Ingestion method starts
+[ 2025-06-20 17:42:16,484 ] 26 root - INFO - Dataset read as pandas Dataframe
+[ 2025-06-20 17:42:16,908 ] 32 root - INFO - Train test split
+[ 2025-06-20 17:42:17,338 ] 38 root - INFO - Ingestion of data is completed

@@ -1,0 +1,13 @@
+[ 2025-06-20 17:44:36,457 ] 22 root - INFO - Data Ingestion method starts
+[ 2025-06-20 17:44:36,520 ] 26 root - INFO - Dataset read as pandas Dataframe
+[ 2025-06-20 17:44:36,945 ] 32 root - INFO - Train test split
+[ 2025-06-20 17:44:37,381 ] 38 root - INFO - Ingestion of data is completed
+[ 2025-06-20 17:44:37,451 ] 91 root - INFO - Reading of Train & Test dataset has been completed
+[ 2025-06-20 17:44:37,451 ] 92 root - INFO - Obtaining preprocessor object... 
+[ 2025-06-20 17:44:37,451 ] 35 root - INFO - Data Transformation Initiated
+[ 2025-06-20 17:44:37,451 ] 46 root - INFO - Pipeline Initiated
+[ 2025-06-20 17:44:37,451 ] 74 root - INFO - Pipeline Completed
+[ 2025-06-20 17:44:37,451 ] 96 root - INFO - Obtained preprocessor object 
+[ 2025-06-20 17:44:37,451 ] 100 root - INFO - Applying preprocessing object on dataset
+[ 2025-06-20 17:44:37,586 ] 113 root - INFO - Preprocessing Successfully Applied
+[ 2025-06-20 17:44:37,586 ] 120 root - INFO - Pickle file is created and saved

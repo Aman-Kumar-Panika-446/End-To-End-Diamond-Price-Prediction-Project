@@ -1,0 +1,14 @@
+[ 2025-06-20 22:24:45,691 ] 97 werkzeug - WARNING -  * Debugger is active!
+[ 2025-06-20 22:24:45,697 ] 97 werkzeug - INFO -  * Debugger PIN: 109-887-752
+[ 2025-06-20 22:24:50,298 ] 97 werkzeug - INFO - 127.0.0.1 - - [20/Jun/2025 22:24:50] "[35m[1mPOST /predict HTTP/1.1[0m" 500 -
+[ 2025-06-20 22:24:50,317 ] 97 werkzeug - INFO - 127.0.0.1 - - [20/Jun/2025 22:24:50] "[36mGET /predict?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[ 2025-06-20 22:24:50,317 ] 97 werkzeug - INFO - 127.0.0.1 - - [20/Jun/2025 22:24:50] "[36mGET /predict?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+[ 2025-06-20 22:24:50,326 ] 97 werkzeug - INFO - 127.0.0.1 - - [20/Jun/2025 22:24:50] "GET /predict?__debugger__=yes&cmd=resource&f=console.png&s=hWF6ntnC2RMVJlv1Y6gA HTTP/1.1" 200 -
+[ 2025-06-20 22:24:55,450 ] 97 werkzeug - INFO - 127.0.0.1 - - [20/Jun/2025 22:24:55] "GET / HTTP/1.1" 200 -
+[ 2025-06-20 22:24:55,461 ] 97 werkzeug - INFO - 127.0.0.1 - - [20/Jun/2025 22:24:55] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+[ 2025-06-20 22:24:56,956 ] 97 werkzeug - INFO - 127.0.0.1 - - [20/Jun/2025 22:24:56] "GET /form HTTP/1.1" 200 -
+[ 2025-06-20 22:24:56,973 ] 97 werkzeug - INFO - 127.0.0.1 - - [20/Jun/2025 22:24:56] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+[ 2025-06-20 22:25:17,157 ] 97 werkzeug - INFO - 127.0.0.1 - - [20/Jun/2025 22:25:17] "[35m[1mPOST /predict HTTP/1.1[0m" 500 -
+[ 2025-06-20 22:25:17,170 ] 97 werkzeug - INFO - 127.0.0.1 - - [20/Jun/2025 22:25:17] "[36mGET /predict?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[ 2025-06-20 22:25:17,170 ] 97 werkzeug - INFO - 127.0.0.1 - - [20/Jun/2025 22:25:17] "[36mGET /predict?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+[ 2025-06-20 22:25:17,177 ] 97 werkzeug - INFO - 127.0.0.1 - - [20/Jun/2025 22:25:17] "[36mGET /predict?__debugger__=yes&cmd=resource&f=console.png&s=hWF6ntnC2RMVJlv1Y6gA HTTP/1.1[0m" 304 -

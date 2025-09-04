@@ -1,0 +1,22 @@
+[ 2025-06-20 23:52:50,882 ] 97 werkzeug - WARNING -  * Debugger is active!
+[ 2025-06-20 23:52:50,889 ] 97 werkzeug - INFO -  * Debugger PIN: 109-887-752
+[ 2025-06-20 23:52:52,749 ] 97 werkzeug - INFO - 127.0.0.1 - - [20/Jun/2025 23:52:52] "GET /form HTTP/1.1" 200 -
+[ 2025-06-20 23:52:52,764 ] 97 werkzeug - INFO - 127.0.0.1 - - [20/Jun/2025 23:52:52] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+[ 2025-06-20 23:53:15,435 ] 22 root - INFO - Data Ingestion method starts
+[ 2025-06-20 23:53:15,523 ] 26 root - INFO - Dataset read as pandas Dataframe
+[ 2025-06-20 23:53:15,947 ] 32 root - INFO - Train test split
+[ 2025-06-20 23:53:16,383 ] 38 root - INFO - Ingestion of data is completed
+[ 2025-06-20 23:53:16,453 ] 89 root - INFO - Reading of Train & Test dataset has been completed
+[ 2025-06-20 23:53:16,453 ] 90 root - INFO - Obtaining preprocessor object... 
+[ 2025-06-20 23:53:16,453 ] 35 root - INFO - Data Transformation Initiated
+[ 2025-06-20 23:53:16,453 ] 46 root - INFO - Pipeline Initiated
+[ 2025-06-20 23:53:16,453 ] 74 root - INFO - Pipeline Completed
+[ 2025-06-20 23:53:16,453 ] 94 root - INFO - Obtained preprocessor object 
+[ 2025-06-20 23:53:16,453 ] 98 root - INFO - Applying preprocessing object on dataset
+[ 2025-06-20 23:53:16,588 ] 111 root - INFO - Preprocessing Successfully Applied
+[ 2025-06-20 23:53:16,588 ] 118 root - INFO - Pickle file is created and saved
+[ 2025-06-20 23:53:16,590 ] 26 root - INFO - Splitting the Independent & Dependent variables
+[ 2025-06-20 23:53:16,754 ] 47 root - INFO - Model Report: {'Linear Regression': 0.9362906819996049, 'Ridge Regression': 0.9362900967491342, 'Lasso Regression': 0.9362869814082755, 'ElasticNet Regression': 0.8544967219374031}
+[ 2025-06-20 23:53:16,754 ] 58 root - INFO - The Best Model is: Linear Regression, R2 Score = 0.9362906819996049
+[ 2025-06-20 23:53:16,758 ] 97 werkzeug - INFO - 127.0.0.1 - - [20/Jun/2025 23:53:16] "POST /predict HTTP/1.1" 200 -
+[ 2025-06-20 23:53:16,769 ] 97 werkzeug - INFO - 127.0.0.1 - - [20/Jun/2025 23:53:16] "[36mGET /static/style.css HTTP/1.1[0m" 304 -

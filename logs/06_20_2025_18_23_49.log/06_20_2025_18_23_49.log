@@ -1,0 +1,16 @@
+[ 2025-06-20 18:23:50,187 ] 22 root - INFO - Data Ingestion method starts
+[ 2025-06-20 18:23:50,246 ] 26 root - INFO - Dataset read as pandas Dataframe
+[ 2025-06-20 18:23:50,671 ] 32 root - INFO - Train test split
+[ 2025-06-20 18:23:51,105 ] 38 root - INFO - Ingestion of data is completed
+[ 2025-06-20 18:23:51,176 ] 91 root - INFO - Reading of Train & Test dataset has been completed
+[ 2025-06-20 18:23:51,176 ] 92 root - INFO - Obtaining preprocessor object... 
+[ 2025-06-20 18:23:51,176 ] 35 root - INFO - Data Transformation Initiated
+[ 2025-06-20 18:23:51,176 ] 46 root - INFO - Pipeline Initiated
+[ 2025-06-20 18:23:51,176 ] 74 root - INFO - Pipeline Completed
+[ 2025-06-20 18:23:51,176 ] 96 root - INFO - Obtained preprocessor object 
+[ 2025-06-20 18:23:51,176 ] 100 root - INFO - Applying preprocessing object on dataset
+[ 2025-06-20 18:23:51,309 ] 113 root - INFO - Preprocessing Successfully Applied
+[ 2025-06-20 18:23:51,310 ] 120 root - INFO - Pickle file is created and saved
+[ 2025-06-20 18:23:51,311 ] 26 root - INFO - Splitting the Independent & Dependent variables
+[ 2025-06-20 18:23:51,324 ] 38 root - INFO - Exception Occured while computing the accuracy of model
+[ 2025-06-20 18:23:51,324 ] 66 root - INFO - Exception occured while training of model

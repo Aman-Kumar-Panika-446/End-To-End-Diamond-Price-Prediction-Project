@@ -1,0 +1,20 @@
+[ 2025-06-20 23:51:30,730 ] 97 werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:7001
+ * Running on http://192.168.63.252:7001
+[ 2025-06-20 23:51:30,730 ] 97 werkzeug - INFO - [33mPress CTRL+C to quit[0m
+[ 2025-06-20 23:51:30,730 ] 97 werkzeug - INFO -  * Restarting with stat
+[ 2025-06-20 23:51:31,473 ] 97 werkzeug - WARNING -  * Debugger is active!
+[ 2025-06-20 23:51:31,479 ] 97 werkzeug - INFO -  * Debugger PIN: 109-887-752
+[ 2025-06-20 23:51:35,257 ] 97 werkzeug - INFO - 127.0.0.1 - - [20/Jun/2025 23:51:35] "POST /predict HTTP/1.1" 200 -
+[ 2025-06-20 23:51:35,273 ] 97 werkzeug - INFO - 127.0.0.1 - - [20/Jun/2025 23:51:35] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+[ 2025-06-20 23:51:44,268 ] 97 werkzeug - INFO - 127.0.0.1 - - [20/Jun/2025 23:51:44] "POST /predict HTTP/1.1" 200 -
+[ 2025-06-20 23:51:44,282 ] 97 werkzeug - INFO - 127.0.0.1 - - [20/Jun/2025 23:51:44] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+[ 2025-06-20 23:51:50,418 ] 97 werkzeug - INFO - 127.0.0.1 - - [20/Jun/2025 23:51:50] "GET / HTTP/1.1" 200 -
+[ 2025-06-20 23:51:50,430 ] 97 werkzeug - INFO - 127.0.0.1 - - [20/Jun/2025 23:51:50] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+[ 2025-06-20 23:51:51,422 ] 97 werkzeug - INFO - 127.0.0.1 - - [20/Jun/2025 23:51:51] "GET /form HTTP/1.1" 200 -
+[ 2025-06-20 23:51:51,435 ] 97 werkzeug - INFO - 127.0.0.1 - - [20/Jun/2025 23:51:51] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+[ 2025-06-20 23:52:13,273 ] 97 werkzeug - INFO - 127.0.0.1 - - [20/Jun/2025 23:52:13] "POST /predict HTTP/1.1" 200 -
+[ 2025-06-20 23:52:13,285 ] 97 werkzeug - INFO - 127.0.0.1 - - [20/Jun/2025 23:52:13] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+[ 2025-06-20 23:52:20,468 ] 97 werkzeug - INFO - 127.0.0.1 - - [20/Jun/2025 23:52:20] "GET /form HTTP/1.1" 200 -
+[ 2025-06-20 23:52:20,484 ] 97 werkzeug - INFO - 127.0.0.1 - - [20/Jun/2025 23:52:20] "[36mGET /static/style.css HTTP/1.1[0m" 304 -

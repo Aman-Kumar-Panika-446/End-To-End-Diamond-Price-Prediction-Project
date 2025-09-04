@@ -1,0 +1,16 @@
+[ 2025-06-20 23:39:33,812 ] 22 root - INFO - Data Ingestion method starts
+[ 2025-06-20 23:39:33,874 ] 26 root - INFO - Dataset read as pandas Dataframe
+[ 2025-06-20 23:39:34,299 ] 32 root - INFO - Train test split
+[ 2025-06-20 23:39:34,735 ] 38 root - INFO - Ingestion of data is completed
+[ 2025-06-20 23:39:34,806 ] 89 root - INFO - Reading of Train & Test dataset has been completed
+[ 2025-06-20 23:39:34,806 ] 90 root - INFO - Obtaining preprocessor object... 
+[ 2025-06-20 23:39:34,806 ] 35 root - INFO - Data Transformation Initiated
+[ 2025-06-20 23:39:34,806 ] 46 root - INFO - Pipeline Initiated
+[ 2025-06-20 23:39:34,806 ] 74 root - INFO - Pipeline Completed
+[ 2025-06-20 23:39:34,806 ] 94 root - INFO - Obtained preprocessor object 
+[ 2025-06-20 23:39:34,806 ] 98 root - INFO - Applying preprocessing object on dataset
+[ 2025-06-20 23:39:34,939 ] 111 root - INFO - Preprocessing Successfully Applied
+[ 2025-06-20 23:39:34,939 ] 118 root - INFO - Pickle file is created and saved
+[ 2025-06-20 23:39:34,942 ] 26 root - INFO - Splitting the Independent & Dependent variables
+[ 2025-06-20 23:39:35,105 ] 47 root - INFO - Model Report: {'Linear Regression': 0.9362906819996049, 'Ridge Regression': 0.9362900967491342, 'Lasso Regression': 0.9362869814082755, 'ElasticNet Regression': 0.8544967219374031}
+[ 2025-06-20 23:39:35,105 ] 58 root - INFO - The Best Model is: Linear Regression, R2 Score = 0.9362906819996049

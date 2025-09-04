@@ -1,0 +1,36 @@
+[ 2025-06-21 23:00:08,743 ] 97 werkzeug - WARNING -  * Debugger is active!
+[ 2025-06-21 23:00:08,748 ] 97 werkzeug - INFO -  * Debugger PIN: 128-143-938
+[ 2025-06-21 23:00:12,064 ] 97 werkzeug - INFO - 127.0.0.1 - - [21/Jun/2025 23:00:12] "GET / HTTP/1.1" 200 -
+[ 2025-06-21 23:00:12,084 ] 97 werkzeug - INFO - 127.0.0.1 - - [21/Jun/2025 23:00:12] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+[ 2025-06-21 23:00:12,084 ] 97 werkzeug - INFO - 127.0.0.1 - - [21/Jun/2025 23:00:12] "[36mGET /static/main.js HTTP/1.1[0m" 304 -
+[ 2025-06-21 23:00:17,940 ] 97 werkzeug - INFO - 127.0.0.1 - - [21/Jun/2025 23:00:17] "GET /form HTTP/1.1" 200 -
+[ 2025-06-21 23:00:17,954 ] 97 werkzeug - INFO - 127.0.0.1 - - [21/Jun/2025 23:00:17] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+[ 2025-06-21 23:00:17,955 ] 97 werkzeug - INFO - 127.0.0.1 - - [21/Jun/2025 23:00:17] "[36mGET /static/main.js HTTP/1.1[0m" 304 -
+[ 2025-06-21 23:03:17,076 ] 22 root - INFO - Data Ingestion method starts
+[ 2025-06-21 23:03:17,165 ] 26 root - INFO - Dataset read as pandas Dataframe
+[ 2025-06-21 23:03:17,595 ] 32 root - INFO - Train test split
+[ 2025-06-21 23:03:18,041 ] 38 root - INFO - Ingestion of data is completed
+[ 2025-06-21 23:03:18,113 ] 89 root - INFO - Reading of Train & Test dataset has been completed
+[ 2025-06-21 23:03:18,113 ] 90 root - INFO - Obtaining preprocessor object... 
+[ 2025-06-21 23:03:18,113 ] 35 root - INFO - Data Transformation Initiated
+[ 2025-06-21 23:03:18,113 ] 46 root - INFO - Pipeline Initiated
+[ 2025-06-21 23:03:18,113 ] 74 root - INFO - Pipeline Completed
+[ 2025-06-21 23:03:18,113 ] 94 root - INFO - Obtained preprocessor object 
+[ 2025-06-21 23:03:18,113 ] 98 root - INFO - Applying preprocessing object on dataset
+[ 2025-06-21 23:03:18,252 ] 111 root - INFO - Preprocessing Successfully Applied
+[ 2025-06-21 23:03:18,253 ] 118 root - INFO - Pickle file is created and saved
+[ 2025-06-21 23:03:18,256 ] 26 root - INFO - Splitting the Independent & Dependent variables
+[ 2025-06-21 23:03:18,425 ] 47 root - INFO - Model Report: {'Linear Regression': 0.9362906819996049, 'Ridge Regression': 0.9362900967491341, 'Lasso Regression': 0.9362869814082755, 'ElasticNet Regression': 0.8544967219374031}
+[ 2025-06-21 23:03:18,425 ] 58 root - INFO - The Best Model is: Linear Regression, R2 Score = 0.9362906819996049
+[ 2025-06-21 23:03:18,429 ] 97 werkzeug - INFO - 127.0.0.1 - - [21/Jun/2025 23:03:18] "POST /predict HTTP/1.1" 200 -
+[ 2025-06-21 23:03:18,445 ] 97 werkzeug - INFO - 127.0.0.1 - - [21/Jun/2025 23:03:18] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+[ 2025-06-21 23:03:18,446 ] 97 werkzeug - INFO - 127.0.0.1 - - [21/Jun/2025 23:03:18] "[36mGET /static/main.js HTTP/1.1[0m" 304 -
+[ 2025-06-21 23:04:29,576 ] 97 werkzeug - INFO - 127.0.0.1 - - [21/Jun/2025 23:04:29] "GET /form HTTP/1.1" 200 -
+[ 2025-06-21 23:04:29,589 ] 97 werkzeug - INFO - 127.0.0.1 - - [21/Jun/2025 23:04:29] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+[ 2025-06-21 23:04:29,590 ] 97 werkzeug - INFO - 127.0.0.1 - - [21/Jun/2025 23:04:29] "[36mGET /static/main.js HTTP/1.1[0m" 304 -
+[ 2025-06-21 23:05:16,059 ] 97 werkzeug - INFO - 127.0.0.1 - - [21/Jun/2025 23:05:16] "POST /predict HTTP/1.1" 200 -
+[ 2025-06-21 23:05:16,073 ] 97 werkzeug - INFO - 127.0.0.1 - - [21/Jun/2025 23:05:16] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+[ 2025-06-21 23:05:16,073 ] 97 werkzeug - INFO - 127.0.0.1 - - [21/Jun/2025 23:05:16] "[36mGET /static/main.js HTTP/1.1[0m" 304 -
+[ 2025-06-21 23:06:55,939 ] 97 werkzeug - INFO - 127.0.0.1 - - [21/Jun/2025 23:06:55] "POST /predict HTTP/1.1" 200 -
+[ 2025-06-21 23:06:55,956 ] 97 werkzeug - INFO - 127.0.0.1 - - [21/Jun/2025 23:06:55] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+[ 2025-06-21 23:06:55,957 ] 97 werkzeug - INFO - 127.0.0.1 - - [21/Jun/2025 23:06:55] "[36mGET /static/main.js HTTP/1.1[0m" 304 -

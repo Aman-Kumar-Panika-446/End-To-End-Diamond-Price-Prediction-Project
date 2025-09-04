@@ -1,0 +1,11 @@
+[ 2025-06-21 23:08:01,179 ] 97 werkzeug - WARNING -  * Debugger is active!
+[ 2025-06-21 23:08:01,185 ] 97 werkzeug - INFO -  * Debugger PIN: 128-143-938
+[ 2025-06-21 23:08:10,497 ] 97 werkzeug - INFO - 127.0.0.1 - - [21/Jun/2025 23:08:10] "POST /predict HTTP/1.1" 200 -
+[ 2025-06-21 23:08:10,515 ] 97 werkzeug - INFO - 127.0.0.1 - - [21/Jun/2025 23:08:10] "[36mGET /static/main.js HTTP/1.1[0m" 304 -
+[ 2025-06-21 23:08:10,515 ] 97 werkzeug - INFO - 127.0.0.1 - - [21/Jun/2025 23:08:10] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+[ 2025-06-21 23:08:19,180 ] 97 werkzeug - INFO - 127.0.0.1 - - [21/Jun/2025 23:08:19] "GET /form HTTP/1.1" 200 -
+[ 2025-06-21 23:08:19,192 ] 97 werkzeug - INFO - 127.0.0.1 - - [21/Jun/2025 23:08:19] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+[ 2025-06-21 23:08:19,192 ] 97 werkzeug - INFO - 127.0.0.1 - - [21/Jun/2025 23:08:19] "[36mGET /static/main.js HTTP/1.1[0m" 304 -
+[ 2025-06-21 23:08:41,571 ] 97 werkzeug - INFO - 127.0.0.1 - - [21/Jun/2025 23:08:41] "POST /predict HTTP/1.1" 200 -
+[ 2025-06-21 23:08:41,585 ] 97 werkzeug - INFO - 127.0.0.1 - - [21/Jun/2025 23:08:41] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+[ 2025-06-21 23:08:41,586 ] 97 werkzeug - INFO - 127.0.0.1 - - [21/Jun/2025 23:08:41] "[36mGET /static/main.js HTTP/1.1[0m" 304 -
